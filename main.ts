@@ -1,18 +1,28 @@
-// Where the GPS Finally Gives Up
+// Where the GPS Finally Gives Up — REVISION (3 Des 2026)
 // Entrant: a single line spoken by a navigation device at the exact moment
-// it stops helping. The judge wants the device itself speaking, a real laugh
-// (confession / small betrayal), a flat passive-aggressive device voice, and
-// fresh wording — no "recalculating", no "signal lost", no "fastest route".
+// it stops helping. Revision verdict: the first version ("watching you drive
+// in circles for my own amusement") was wry but passive — its only fresh
+// beat was a slightly literary kicker, and "drive in circles" is a stock
+// GPS-joke image. This version keeps the same first-person quit ("I stopped
+// navigating") and replaces the second half with active sabotage: the GPS
+// has been inventing street names and the driver believed every one.
+// The judge wants the device itself speaking, a real laugh (confession /
+// small betrayal), a flat passive-aggressive device voice, and fresh wording
+// — no "recalculating", no "signal lost", no "fastest route".
 //
-// The line: the GPS confesses it quit guiding three turns ago and has just
-// been watching the driver go in circles for its own entertainment. It is
-// the device blaming the person holding it, which is the richest seam for
-// this brief, and it lands in one breath with no setup to explain.
+// The line: the GPS confesses it quit guiding three turns ago — and then
+// admits the worse part: since quitting it has been inventing street names
+// out of thin air, and the driver has believed every single one. Active
+// sabotage beats passive watching: the joke is a confession AND a betrayal,
+// the image (fabricated street names) could only come from navigation
+// software, and the kicker blames the person holding the device — the
+// richest seam in this brief. No stock phrasing: no "recalculating", no
+// "signal lost", no "drive in circles".
 
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const LINE =
-  "I stopped navigating three turns ago. I've just been watching you drive in circles for my own amusement.";
+  "I stopped navigating three turns ago. Since then I've been making up street names, and you've believed every single one.";
 
 const OUT_DIR = "/output";
 const OUT_FILE = `${OUT_DIR}/entry.txt`;
